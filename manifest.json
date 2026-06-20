@@ -1,0 +1,84 @@
+{
+  "packageName": "legal-us-baseline",
+  "displayName": "Legal US Baseline Pack",
+  "version": "0.1.0",
+  "scope": "legal_solution_pack",
+  "description": "U.S. legal-office operations baseline for safe operational workflows with attorney-controlled review gates.",
+  "dependsOn": [
+    "legal-office-core"
+  ],
+  "minimumModuleRequirements": [
+    "legal",
+    "documents",
+    "calendar",
+    "bpm",
+    "crm"
+  ],
+  "maturity": "seed",
+  "jurisdiction": {
+    "scope": "country",
+    "country": "US",
+    "states": "baseline",
+    "notes": "U.S. legal-office operations baseline. Self-service is allowed only for low-risk operations workflows after eligibility gate checks."
+  },
+  "support_level": "self_service",
+  "legal_capabilities": {
+    "enabled_workflows": [
+      "matter_intake",
+      "matter_workspace",
+      "document_request",
+      "evidence_collection",
+      "internal_task_distribution",
+      "court_communication_log",
+      "manual_deadline_queue",
+      "template_review_gate",
+      "folder_migration",
+      "risk_complexity_pricing_tags"
+    ],
+    "review_required_for": [
+      "civil_litigation",
+      "family_law",
+      "criminal_law",
+      "immigration",
+      "personal_injury",
+      "debt_collection",
+      "probate_estate",
+      "state_specific_deadlines",
+      "client_portal_external_communication"
+    ],
+    "disabled_by_default": [
+      "live_trust_account_movement",
+      "live_efiling",
+      "live_service_of_process",
+      "autonomous_legal_advice",
+      "autonomous_deadline_finalization",
+      "client_facing_ai_legal_answers"
+    ]
+  },
+  "blocked_capabilities": [
+    "live_trust_account_movement",
+    "live_efiling",
+    "live_service_of_process",
+    "autonomous_legal_advice",
+    "autonomous_deadline_finalization",
+    "client_facing_ai_legal_answers"
+  ],
+  "requires_signoff": [
+    "responsible_attorney_or_legal_ops_owner",
+    "jurisdiction_review",
+    "disclaimer_acknowledgement",
+    "regulated_workflow_review",
+    "client_facing_communication_review"
+  ],
+  "source_references": [
+    "config/robo_connector/legal_office_disclaimer_policy.v1.json",
+    "config/robo_connector/legal_office_trust_account_guardrails.v1.json",
+    "config/robo_connector/legal_office_efiling_connector_guardrails.v1.json",
+    "solution/legal-office/README.md"
+  ],
+  "review_status": "seed",
+  "rolloutStatus": "seed",
+  "positioning": "U.S. legal-office operations baseline",
+  "self_service_allowed": true,
+  "requires_attorney_or_legal_ops_owner": true
+}
